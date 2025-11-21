@@ -1,0 +1,7 @@
+{
+  "name": "StudioLens - 智能影棚预约系统",
+  "description": "全流程影棚预约管理系统，集成AI智能巡检、设备借用、审批流及值班管理功能。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
